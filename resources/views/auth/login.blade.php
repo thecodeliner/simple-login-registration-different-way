@@ -38,7 +38,7 @@
 
     </div>
     <!-- Login Form -->
-    <form id="loginForm" class="space-y-4" method="post" action="{{ route('auth.login') }}">
+    <form id="loginForm" class="space-y-4" method="post" action="{{ route('login') }}">
         @csrf
       <div>
         <label class="block text-gray-600 mb-1">Email</label>
@@ -55,7 +55,7 @@
     <!-- Toggle Link -->
     <p class="text-center text-sm text-gray-600 mt-4">
       <span id="toggleText">Don't have an account?</span>
-      <a href="{{ route('register') }}" id="toggleBtn" class="text-blue-600 hover:underline font-medium">Register</a>
+      <a href="{{ route('showRegister') }}" id="toggleBtn" class="text-blue-600 hover:underline font-medium">Register</a>
     </p>
   </div>
 

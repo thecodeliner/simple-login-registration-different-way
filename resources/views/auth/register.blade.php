@@ -30,7 +30,7 @@
 
     </div>
     <!-- Register Form (hidden by default) -->
-    <form id="registerForm" class="space-y-4 " method="POST" action="{{ route('auth.register') }}">
+    <form id="registerForm" class="space-y-4 " method="POST" action="{{ route('register') }}">
         @csrf
 
       <div>
@@ -50,7 +50,7 @@
     <!-- Toggle Link -->
     <p class="text-center text-sm text-gray-600 mt-4">
       <span id="toggleText">Have an account?</span>
-      <a href="{{ route('login') }}" id="toggleBtn" class="text-blue-600 hover:underline font-medium">Login</a>
+      <a href="{{ route('showLogin') }}" id="toggleBtn" class="text-blue-600 hover:underline font-medium">Login</a>
     </p>
   </div>
 
